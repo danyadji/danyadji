@@ -40,7 +40,6 @@ Halo, saya **Dany Adji**, lulusan **S1 Sistem Informasi** yang berfokus pada pen
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=danyadji&show_icons=true&theme=default&title_color=0A66C2&icon_color=0A66C2&text_color=333333&bg_color=ffffff&hide_border=true" alt="stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danyadji&layout=compact&theme=default&title_color=0A66C2&text_color=333333&bg_color=ffffff&hide_border=true" alt="top languages" />
 </p>
 
